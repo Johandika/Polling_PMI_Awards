@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: #F7F7F7; /* Fallback */
+  background-image: linear-gradient(to top, #FFF1EB 0%, #ACE0F9 100%);
+}
